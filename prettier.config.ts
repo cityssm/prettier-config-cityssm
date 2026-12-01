@@ -14,11 +14,7 @@ export const prettierConfig: Config = {
 export const prettierSqlConfig: Config = {
   ...prettierConfig,
 
-  plugins: [
-    '@prettier/plugin-yuku',
-    'prettier-plugin-embed',
-    'prettier-plugin-sql'
-  ],
+  plugins: ['prettier-plugin-embed', 'prettier-plugin-sql'],
 
   /*
   Disable HTML embedding for now, breaks formatting with template literals

@@ -5,7 +5,7 @@ import { exec } from 'node:child_process'
 import process from 'node:process'
 
 const prettierCommand =
-  'prettier ./test/unpretty.sample.ts --check --config prettier.config.js'
+  'prettier ./test/*.sample.ts --check --config ./test/prettier.config.js --write'
 
 console.log(`Running ${prettierCommand} ...`)
 
