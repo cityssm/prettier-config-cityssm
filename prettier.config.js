@@ -9,11 +9,7 @@ export const prettierConfig = {
 };
 export const prettierSqlConfig = {
     ...prettierConfig,
-    plugins: [
-        '@prettier/plugin-yuku',
-        'prettier-plugin-embed',
-        'prettier-plugin-sql'
-    ],
+    plugins: ['prettier-plugin-embed', 'prettier-plugin-sql'],
     /*
     Disable HTML embedding for now, breaks formatting with template literals
     */

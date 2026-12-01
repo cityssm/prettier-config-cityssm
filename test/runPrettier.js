@@ -2,7 +2,7 @@
 /* eslint-disable no-console -- Test code output. */
 import { exec } from 'node:child_process';
 import process from 'node:process';
-const prettierCommand = 'prettier ./test/*.sample.ts --check --config ./test/prettier.config.js --write';
+const prettierCommand = 'prettier ./test/*.sample.ts --check --config ./test/prettier.config.js';
 console.log(`Running ${prettierCommand} ...`);
 try {
     // eslint-disable-next-line sonarjs/no-os-command-from-path
