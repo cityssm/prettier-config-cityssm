@@ -24,7 +24,7 @@
     "prettier-config"
   ],
   "dependencies": {
-    "@prettier/plugin-yuku": "^0.0.3",
+    "@prettier/plugin-yuku": "^0.0.4",
     "prettier": "^3.10.1",
     "prettier-plugin-embed": "^0.8.2",
     "prettier-plugin-sql": "^0.20.0"
